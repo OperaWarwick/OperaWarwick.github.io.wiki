@@ -42,7 +42,7 @@ This style creates a white box on the page where content can be entered. For exa
 
 ![image](https://user-images.githubusercontent.com/57105778/174865034-83f6825b-af56-4577-81ee-3b59c6429cf4.png)
 
-To create a new page box, use the tags: <div class="page-box"> </div> and place the content you want to display between the open and close tags. 
+To create a new page box, use the tags: `<div class="page-box">` `</div>` and place the content you want to display between the open and close tags. 
 ```
 <div class="page-box">
     <p> Opera Warwick... </p>
